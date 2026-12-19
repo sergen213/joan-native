@@ -1,5 +1,7 @@
 # Wars and Warriors: Joan of Arc — native Linux port
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X4J02COYWB)
+
 A clean-room-style native Linux reconstruction of Enlight Software's 2004 game *Wars and Warriors: Joan of Arc*.
 
 ## Status
